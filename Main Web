@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Endless Smile Foundation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #333;
+      background: #fdfdfd;
+      line-height: 1.6;
+    }
+    /* Header / Hero */
+    header {
+      background: url("https://images.unsplash.com/photo-1530026405186-ed1f139313f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      top:0; left:0; width:100%; height:100%;
+      background: rgba(0,0,0,0.55);
+    }
+    header .content {
+      position: relative;
+      z-index: 1;
+      animation: fadeIn 2s ease-out;
+    }
+    header img.logo {
+      width: 120px;
+      margin-bottom: 1rem;
+    }
+    header h1 {
+      font-size: 3.2rem;
+      font-weight: 700;
+    }
+    header p {
+      margin-top: 1rem;
+      font-size: 1.3rem;
+    }
+    header .btn {
+      margin-top: 2rem;
+      padding: 0.9rem 1.8rem;
+      background: #ffb300;
+      color: white;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    header .btn:hover { background: #ff9800; }
+
+    /* Navbar */
+    nav {
+      background: #fff;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #ff9800; }
+
+    /* Sections */
+    section {
+      padding: 5rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease-out;
+    }
+    section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    section h2 {
+      text-align: center;
+      font-size: 2.2rem;
+      color: #ff9800;
+      margin-bottom: 2rem;
+    }
+
+    /* Projects */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+    .card h3 {
+      margin-bottom: 1rem;
+      color: #333;
+    }
+
+    /* Join Section */
+    .join {
+      background: linear-gradient(135deg, #ffb300, #ff9800);
+      color: white;
+      text-align: center;
+      padding: 4rem 2rem;
+      border-radius: 14px;
+    }
+    .join h2 { color: white; }
+    .join .btn {
+      background: white;
+      color: #ff9800;
+      margin-top: 1rem;
+      padding: 0.8rem 1.6rem;
+    }
+    .join .btn:hover { background: #f1f1f1; }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: #aaa;
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 3rem;
+    }
+    footer a {
+      color: #ffb300;
+      text-decoration: none;
+      margin: 0 0.5rem;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header>
+    <div class="content">
+      <img src="https://img.icons8.com/emoji/96/000000/smiling-face-with-smiling-eyes.png" alt="Logo" class="logo">
+      <h1>Endless Smile Foundation</h1>
+      <p>Bringing Smiles, Creating Change</p>
+      <a href="#join" class="btn">Get Involved</a>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#join">Join Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      The Endless Smile Foundation is a student-led club dedicated to spreading joy, kindness, 
+      and positive impact in our community. We believe small acts of kindness create big waves of change.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Our Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Smile Drives</h3>
+        <p>Donation drives for toys, books, and essentials to bring happiness to families in need.</p>
+      </div>
+      <div class="card">
+        <h3>Community Events</h3>
+        <p>Volunteering and awareness campaigns to unite our school and local community.</p>
+      </div>
+      <div class="card">
+        <h3>Peer Support</h3>
+        <p>Creating a culture of encouragement, positivity, and support among students.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" class="join">
+    <h2>Join Us</h2>
+    <p>Be part of something bigger. Help us spread smiles everywhere you go!</p>
+    <a href="mailto:endlesssmileclub@gmail.com" class="btn">Email Us</a>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p style="text-align:center;">📧 endlesssmileclub@gmail.com</p>
+    <p style="text-align:center;">📸 Instagram: @endlesssmilefoundation</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Endless Smile Foundation | <a href="#about">About</a> • <a href="#projects">Projects</a> • <a href="#join">Join</a></p>
+  </footer>
+
+  <!-- Scroll Reveal -->
+  <script>
+    const sections = document.querySelectorAll("section");
+    const revealOnScroll = () => {
+      const triggerBottom = window.innerHeight * 0.85;
+      sections.forEach(sec => {
+        const boxTop = sec.getBoundingClientRect().top;
+        if(boxTop < triggerBottom) {
+          sec.classList.add("show");
+        }
+      });
+    };
+    window.addEventListener("scroll", revealOnScroll);
+    revealOnScroll();
+  </script>
+</body>
+</html>
